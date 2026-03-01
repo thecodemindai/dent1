@@ -34,36 +34,43 @@ export default function App() {
   const isClinicView = selectedCategory === 'Clinic Tour';
 
   return (
-    <div className="min-h-screen w-full bg-[#E0D9F6] font-sans text-[#1A1A1A]">
+    <div className="min-h-screen w-full bg-[#F3F0FF] font-sans text-[#1A1A1A] relative overflow-hidden">
       
+      {/* Background Gradient Mesh */}
+      <div className="fixed inset-0 z-0 pointer-events-none">
+        <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-purple-200/40 rounded-full blur-[120px]" />
+        <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-indigo-200/40 rounded-full blur-[120px]" />
+        <div className="absolute top-[40%] left-[40%] w-[30%] h-[30%] bg-pink-100/40 rounded-full blur-[100px]" />
+      </div>
+
       {/* Public Header */}
-      <header className="fixed top-0 left-0 right-0 z-40 bg-[#E0D9F6]/80 backdrop-blur-md border-b border-white/20">
+      <header className="fixed top-0 left-0 right-0 z-40 bg-white/70 backdrop-blur-xl border-b border-white/40 shadow-sm">
         <div className="max-w-7xl mx-auto px-6 md:px-12 h-20 flex justify-between items-center">
           <div className="flex items-center gap-3">
             {/* Logo removed as requested */}
-            <span className="font-serif font-bold text-2xl tracking-tight text-[#1A1A1A]">Lavender Dental</span>
+            <span className="font-serif font-bold text-2xl tracking-tight text-[#2D2438]">Lavender Dental</span>
           </div>
 
           <div className="hidden md:flex items-center gap-8">
-            <a href="#treatments" className="text-sm font-medium text-gray-600 hover:text-black transition-colors">Treatments</a>
-            <a href="#specialists" className="text-sm font-medium text-gray-600 hover:text-black transition-colors">Specialists</a>
-            <a href="#clinic" className="text-sm font-medium text-gray-600 hover:text-black transition-colors">Our Clinic</a>
+            <a href="#treatments" className="text-sm font-medium text-gray-600 hover:text-[#7C3AED] transition-colors">Treatments</a>
+            <a href="#specialists" className="text-sm font-medium text-gray-600 hover:text-[#7C3AED] transition-colors">Specialists</a>
+            <a href="#clinic" className="text-sm font-medium text-gray-600 hover:text-[#7C3AED] transition-colors">Our Clinic</a>
           </div>
 
           <div className="flex items-center gap-4">
             <div className="hidden md:block text-right">
               <p className="text-xs font-bold text-gray-900">Call Us</p>
-              <p className="text-xs text-gray-500">+1 (555) 123-4567</p>
+              <p className="text-xs text-gray-500">+91 98765 43210</p>
             </div>
-            <button className="p-3 bg-white rounded-full shadow-md hover:shadow-lg hover:scale-105 transition-all duration-300 group border border-white/50">
-               <Phone className="w-5 h-5 text-gray-700 group-hover:text-[#7C3AED] transition-colors" />
+            <button className="p-3 bg-[#7C3AED] rounded-full shadow-lg hover:shadow-purple-300/50 hover:scale-105 transition-all duration-300 group border border-white/20">
+               <Phone className="w-5 h-5 text-white group-hover:rotate-12 transition-transform" />
             </button>
           </div>
         </div>
       </header>
 
       {/* Main Content */}
-      <main className="pt-28 pb-12 px-6 md:px-12 max-w-7xl mx-auto">
+      <main className="pt-32 pb-12 px-6 md:px-12 max-w-7xl mx-auto relative z-10">
         
         {/* Hero Section */}
         <div className="mb-16 md:mb-24 flex flex-col md:flex-row md:items-end md:justify-between gap-8">
@@ -73,27 +80,27 @@ export default function App() {
             transition={{ duration: 0.6 }}
             className="max-w-2xl"
           >
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/40 backdrop-blur-md border border-white/60 mb-8 shadow-sm">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/60 backdrop-blur-md border border-white/60 mb-8 shadow-sm">
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
               </span>
               <span className="text-xs font-bold uppercase tracking-wider text-gray-700">Accepting New Patients</span>
             </div>
-            <h1 className="text-5xl md:text-8xl font-bold tracking-tight leading-[0.9] text-[#1A1A1A] mb-8 font-serif">
-              Your Smile <br />
-              Deserves <br />
-              The Best
+            <h1 className="text-5xl md:text-8xl font-bold tracking-tight leading-[0.9] text-[#2D2438] mb-8 font-serif">
+              World Class <br />
+              Dental Care <br />
+              In India
             </h1>
             <p className="text-lg md:text-xl text-gray-600 font-medium max-w-lg leading-relaxed">
-              Experience world-class dental care in a relaxing, spa-like environment designed for your comfort. Book your visit online instantly.
+              Experience advanced dental treatments in a relaxing, spa-like environment. Trusted by 10,000+ happy smiles across Bangalore.
             </p>
           </motion.div>
           
           {/* Desktop Stat */}
-          <div className="hidden md:block text-right opacity-40 hover:opacity-100 transition-opacity duration-500">
-            <span className="text-9xl font-bold tracking-tighter font-serif block leading-[0.8]">2.5k</span>
-            <span className="text-xl font-medium uppercase tracking-widest">Happy Smiles</span>
+          <div className="hidden md:block text-right opacity-60 hover:opacity-100 transition-opacity duration-500">
+            <span className="text-9xl font-bold tracking-tighter font-serif block leading-[0.8] text-[#2D2438]">10k+</span>
+            <span className="text-xl font-medium uppercase tracking-widest text-gray-500">Happy Smiles</span>
           </div>
         </div>
 
@@ -105,7 +112,7 @@ export default function App() {
             
             {/* Modern Filters & Header */}
             <div className="sticky top-24 z-30 -mx-4 px-4 md:mx-0 md:px-0">
-              <div className="w-full bg-white/30 backdrop-blur-xl border border-white/40 shadow-lg shadow-purple-500/5 p-1.5 rounded-full flex items-center justify-center">
+              <div className="w-full bg-white/60 backdrop-blur-xl border border-white/50 shadow-xl shadow-purple-900/5 p-1.5 rounded-full flex items-center justify-center">
                 <div className="flex gap-1 overflow-x-auto pb-1 md:pb-0 scrollbar-hide px-2 md:px-0 items-center w-full md:w-auto justify-start md:justify-center">
                   {categories.map((cat) => (
                     <button
@@ -121,7 +128,7 @@ export default function App() {
                       {selectedCategory === cat && (
                         <motion.div
                           layoutId="activeCategory"
-                          className="absolute inset-0 bg-[#1A1A1A] rounded-full -z-10 shadow-md"
+                          className="absolute inset-0 bg-[#2D2438] rounded-full -z-10 shadow-md"
                           transition={{ type: "spring", bounce: 0.2, duration: 0.6 }}
                         />
                       )}
@@ -151,7 +158,7 @@ export default function App() {
                           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" 
                         />
                       </div>
-                      <h4 className="font-bold text-sm leading-tight">{img.title}</h4>
+                      <h4 className="font-bold text-sm leading-tight text-[#2D2438]">{img.title}</h4>
                       <span className="text-xs text-gray-500 font-medium uppercase tracking-wide">{img.category}</span>
                     </motion.div>
                   ))
@@ -167,7 +174,7 @@ export default function App() {
                         setSelectedService(service);
                         setIsBookingOpen(true);
                       }}
-                      className="group cursor-pointer bg-white/60 backdrop-blur-md p-3 rounded-[2rem] hover:shadow-xl hover:shadow-purple-500/10 transition-all duration-500 border border-white/60 hover:border-white hover:-translate-y-1"
+                      className="group cursor-pointer bg-white/70 backdrop-blur-md p-3 rounded-[2rem] hover:shadow-2xl hover:shadow-purple-500/10 transition-all duration-500 border border-white/60 hover:border-purple-200 hover:-translate-y-1"
                     >
                       <div className="relative aspect-square rounded-2xl overflow-hidden mb-4 shadow-inner bg-gray-100">
                         <img 
@@ -176,15 +183,15 @@ export default function App() {
                           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" 
                         />
                         <div className="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors duration-500" />
-                        <div className="absolute bottom-3 right-3 bg-white/90 backdrop-blur-md px-3 py-1.5 rounded-xl text-xs font-bold shadow-sm">
-                          ${service.price}
+                        <div className="absolute bottom-3 right-3 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-xl text-xs font-bold shadow-sm text-[#2D2438]">
+                          ₹{service.price.toLocaleString('en-IN')}
                         </div>
                         <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                           <span className="bg-white/95 backdrop-blur-xl px-5 py-2.5 rounded-full font-bold text-sm shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Book Now</span>
+                           <span className="bg-[#2D2438] text-white backdrop-blur-xl px-5 py-2.5 rounded-full font-bold text-sm shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Book Now</span>
                         </div>
                       </div>
                       <div className="px-2 pb-2">
-                        <h4 className="font-bold text-lg leading-tight font-serif mb-1.5">{service.title}</h4>
+                        <h4 className="font-bold text-lg leading-tight font-serif mb-1.5 text-[#2D2438]">{service.title}</h4>
                         <div className="flex justify-between items-center">
                           <span className="text-[10px] font-bold text-gray-500 uppercase tracking-wider bg-white/50 px-2 py-1 rounded-md">{service.category}</span>
                           <div className="flex items-center gap-1 text-xs text-gray-400 font-medium">
@@ -202,8 +209,8 @@ export default function App() {
           {/* Right Column: Specialists (lg:col-span-4) */}
           <div className="lg:col-span-4 space-y-6" id="specialists">
             <div className="flex justify-between items-end">
-              <h2 className="text-xl font-bold font-serif">Top Specialists</h2>
-              <button className="text-sm font-medium text-gray-500 hover:text-black flex items-center gap-1">
+              <h2 className="text-xl font-bold font-serif text-[#2D2438]">Top Specialists</h2>
+              <button className="text-sm font-medium text-gray-500 hover:text-[#7C3AED] flex items-center gap-1 transition-colors">
                 View all <ChevronRight className="w-4 h-4" />
               </button>
             </div>
@@ -211,21 +218,21 @@ export default function App() {
             {/* Desktop: Vertical List / Mobile: Glass Shelf */}
             <div className="hidden lg:flex flex-col gap-4">
               {DOCTORS.map((doctor) => (
-                <div key={doctor.id} className="flex items-center gap-4 p-4 bg-white/60 backdrop-blur-sm rounded-2xl border border-white/50 hover:bg-white hover:shadow-lg transition-all cursor-pointer group">
-                  <div className="w-16 h-16 rounded-xl overflow-hidden shadow-sm shrink-0">
+                <div key={doctor.id} className="flex items-center gap-4 p-4 bg-white/60 backdrop-blur-sm rounded-2xl border border-white/50 hover:bg-white hover:shadow-xl hover:shadow-purple-500/5 transition-all cursor-pointer group">
+                  <div className="w-16 h-16 rounded-xl overflow-hidden shadow-sm shrink-0 border border-white">
                     <img src={doctor.image} alt={doctor.name} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
                   </div>
                   <div>
-                    <h3 className="font-serif font-bold text-lg leading-tight">{doctor.name}</h3>
-                    <p className="text-xs text-purple-600 font-medium uppercase tracking-wider mb-1">{doctor.specialty}</p>
+                    <h3 className="font-serif font-bold text-lg leading-tight text-[#2D2438]">{doctor.name}</h3>
+                    <p className="text-xs text-[#7C3AED] font-bold uppercase tracking-wider mb-1">{doctor.specialty}</p>
                     <div className="flex items-center gap-1 text-xs text-gray-500">
                        <span className="text-yellow-500">★</span> {doctor.rating} ({doctor.reviews} reviews)
                     </div>
                   </div>
                 </div>
               ))}
-              <div className="p-4 rounded-2xl border-2 border-dashed border-gray-300 flex items-center justify-center text-gray-500 hover:border-purple-400 hover:text-purple-600 hover:bg-purple-50 transition-all cursor-pointer h-24">
-                <span className="font-medium text-sm">View All Specialists</span>
+              <div className="p-4 rounded-2xl border-2 border-dashed border-gray-300 flex items-center justify-center text-gray-400 hover:border-[#7C3AED] hover:text-[#7C3AED] hover:bg-purple-50 transition-all cursor-pointer h-24 font-medium">
+                View All Specialists
               </div>
             </div>
 
@@ -244,26 +251,32 @@ export default function App() {
             </div>
 
             {/* Promo Card (Desktop Only) */}
-            <div className="hidden lg:block bg-[#1A1A1A] text-white p-6 rounded-3xl mt-8 relative overflow-hidden">
-               <div className="absolute top-0 right-0 w-32 h-32 bg-purple-500 rounded-full blur-[60px] opacity-50 -translate-y-1/2 translate-x-1/2" />
-               <h3 className="text-2xl font-serif font-bold mb-2 relative z-10">New Patient?</h3>
-               <p className="text-gray-400 text-sm mb-6 relative z-10">Get a complimentary consultation for your first visit. Valid until Sunday.</p>
-               <button className="w-full py-3 bg-white text-black rounded-xl font-bold text-sm hover:bg-gray-100 transition-colors relative z-10">
-                  Book Consultation
+            <div className="hidden lg:block bg-[#2D2438] text-white p-8 rounded-[2rem] mt-8 relative overflow-hidden shadow-2xl shadow-purple-900/20">
+               <div className="absolute top-0 right-0 w-48 h-48 bg-[#7C3AED] rounded-full blur-[80px] opacity-40 -translate-y-1/2 translate-x-1/2" />
+               <div className="absolute bottom-0 left-0 w-32 h-32 bg-pink-500 rounded-full blur-[60px] opacity-20 translate-y-1/2 -translate-x-1/2" />
+               
+               <h3 className="text-3xl font-serif font-bold mb-3 relative z-10">New Patient?</h3>
+               <p className="text-gray-300 text-sm mb-8 relative z-10 leading-relaxed">Get a complimentary consultation and X-ray for your first visit. Valid at our Indiranagar & Koramangala branches.</p>
+               <button className="w-full py-3.5 bg-white text-[#2D2438] rounded-xl font-bold text-sm hover:bg-gray-100 transition-colors relative z-10 shadow-lg">
+                  Book Free Consultation
                </button>
             </div>
 
             {/* Footer Info */}
             <div className="mt-8 pt-8 border-t border-black/5">
                <div className="flex gap-4 mb-4">
-                  <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-sm hover:bg-purple-100 transition-colors cursor-pointer">
+                  <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-sm hover:bg-[#7C3AED] hover:text-white transition-all cursor-pointer text-gray-600">
                      <Instagram className="w-5 h-5" />
                   </div>
-                  <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-sm hover:bg-purple-100 transition-colors cursor-pointer">
+                  <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-sm hover:bg-[#7C3AED] hover:text-white transition-all cursor-pointer text-gray-600">
                      <Facebook className="w-5 h-5" />
                   </div>
                </div>
-               <p className="text-xs text-gray-500">© 2024 Lavender Dental Studio.<br/>All rights reserved.</p>
+               <p className="text-xs text-gray-500 leading-relaxed">
+                 © 2024 Lavender Dental Studio.<br/>
+                 123, Park Street, Indiranagar,<br/>
+                 Bangalore, Karnataka 560038
+               </p>
             </div>
           </div>
 
